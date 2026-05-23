@@ -30,36 +30,80 @@ import food13 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.28_1779540403803.
 import food14 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.30_(1)_1779540403804.jpeg";
 import food15 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.30_1779540403804.jpeg";
 import food16 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.31_(1)_1779540403805.jpeg";
+import food17 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.31_1779541606208.jpeg";
+import food18 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.32_(1)_1779541606209.jpeg";
+import food19 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.32_1779541606210.jpeg";
+import food20 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.33_(1)_1779541606211.jpeg";
+import food21 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.33_(2)_1779541606212.jpeg";
+import food22 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.33_1779541606213.jpeg";
+import food23 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.34_(1)_1779541606215.jpeg";
+import food24 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.34_1779541606217.jpeg";
+import food25 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.37_(1)_1779541606219.jpeg";
+import food26 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.37_(2)_1779541606222.jpeg";
+import food27 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.37_(3)_1779541606223.jpeg";
+import food28 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.37_1779541606224.jpeg";
+import food29 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.38_(1)_1779541606225.jpeg";
+import food30 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.38_1779541606226.jpeg";
+import food31 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.39_(1)_1779541606226.jpeg";
+import food32 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.39_1779541606227.jpeg";
+import food33 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.41_(1)_1779541606228.jpeg";
+import food34 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.41_1779541606228.jpeg";
+import food35 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.42_(1)_1779541606229.jpeg";
+import food36 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.42_(2)_1779541606230.jpeg";
 
 const DEFAULT_GALLERY: GalleryImage[] = [
-  { id: "f1", src: food1, tags: ["Plating Style"], addedAt: Date.now() },
-  { id: "f2", src: food2, tags: ["Vibrant Hues"], addedAt: Date.now() },
-  { id: "f3", src: food3, tags: ["Textures"], addedAt: Date.now() },
-  { id: "f4", src: food4, tags: ["Textures"], addedAt: Date.now() },
-  { id: "f5", src: food5, tags: ["Plating Style"], addedAt: Date.now() },
-  { id: "f6", src: food6, tags: ["Plating Style"], addedAt: Date.now() },
-  { id: "f7", src: food7, tags: ["Textures"], addedAt: Date.now() },
-  { id: "f8", src: food8, tags: ["Plating Style"], addedAt: Date.now() },
-  { id: "f9", src: food9, tags: ["Textures"], addedAt: Date.now() },
-  { id: "f10", src: food10, tags: ["Textures"], addedAt: Date.now() },
-  { id: "f11", src: food11, tags: ["Textures"], addedAt: Date.now() },
-  { id: "f12", src: food12, tags: ["Plating Style"], addedAt: Date.now() },
-  { id: "f13", src: food13, tags: ["Plating Style"], addedAt: Date.now() },
-  { id: "f14", src: food14, tags: ["Plating Style"], addedAt: Date.now() },
-  { id: "f15", src: food15, tags: ["Plating Style"], addedAt: Date.now() },
-  { id: "f16", src: food16, tags: ["Vibrant Hues"], addedAt: Date.now() },
+  { id: "f1",  src: food1,  tags: ["Plating Style"], addedAt: 1 },
+  { id: "f2",  src: food2,  tags: ["Vibrant Hues"], addedAt: 2 },
+  { id: "f3",  src: food3,  tags: ["Textures"], addedAt: 3 },
+  { id: "f4",  src: food4,  tags: ["Textures"], addedAt: 4 },
+  { id: "f5",  src: food5,  tags: ["Plating Style"], addedAt: 5 },
+  { id: "f6",  src: food6,  tags: ["Plating Style"], addedAt: 6 },
+  { id: "f7",  src: food7,  tags: ["Textures"], addedAt: 7 },
+  { id: "f8",  src: food8,  tags: ["Plating Style"], addedAt: 8 },
+  { id: "f9",  src: food9,  tags: ["Textures"], addedAt: 9 },
+  { id: "f10", src: food10, tags: ["Textures"], addedAt: 10 },
+  { id: "f11", src: food11, tags: ["Textures"], addedAt: 11 },
+  { id: "f12", src: food12, tags: ["Plating Style"], addedAt: 12 },
+  { id: "f13", src: food13, tags: ["Plating Style", "Vibrant Hues"], addedAt: 13 },
+  { id: "f14", src: food14, tags: ["Plating Style"], addedAt: 14 },
+  { id: "f15", src: food15, tags: ["Plating Style"], addedAt: 15 },
+  { id: "f16", src: food16, tags: ["Vibrant Hues"], addedAt: 16 },
+  { id: "f17", src: food17, tags: ["Plating Style", "Textures"], addedAt: 17 },
+  { id: "f18", src: food18, tags: ["Plating Style", "Vibrant Hues"], addedAt: 18 },
+  { id: "f19", src: food19, tags: ["Textures"], addedAt: 19 },
+  { id: "f20", src: food20, tags: ["Plating Style", "Vibrant Hues"], addedAt: 20 },
+  { id: "f21", src: food21, tags: ["Textures"], addedAt: 21 },
+  { id: "f22", src: food22, tags: ["Vibrant Hues", "Plating Style"], addedAt: 22 },
+  { id: "f23", src: food23, tags: ["Vibrant Hues", "Textures"], addedAt: 23 },
+  { id: "f24", src: food24, tags: ["Plating Style"], addedAt: 24 },
+  { id: "f25", src: food25, tags: ["Textures"], addedAt: 25 },
+  { id: "f26", src: food26, tags: ["Plating Style", "Textures"], addedAt: 26 },
+  { id: "f27", src: food27, tags: ["Vibrant Hues", "Plating Style"], addedAt: 27 },
+  { id: "f28", src: food28, tags: ["Plating Style", "Textures"], addedAt: 28 },
+  { id: "f29", src: food29, tags: ["Vibrant Hues", "Plating Style"], addedAt: 29 },
+  { id: "f30", src: food30, tags: ["Textures"], addedAt: 30 },
+  { id: "f31", src: food31, tags: ["Plating Style"], addedAt: 31 },
+  { id: "f32", src: food32, tags: ["Plating Style", "Textures"], addedAt: 32 },
+  { id: "f33", src: food33, tags: ["Vibrant Hues", "Plating Style"], addedAt: 33 },
+  { id: "f34", src: food34, tags: ["Textures", "Vibrant Hues"], addedAt: 34 },
+  { id: "f35", src: food35, tags: ["Plating Style"], addedAt: 35 },
+  { id: "f36", src: food36, tags: ["Plating Style", "Textures"], addedAt: 36 },
 ];
+
+const DEFAULT_IDS = new Set(DEFAULT_GALLERY.map((img) => img.id));
 
 export const getGallery = (): GalleryImage[] => {
   try {
-    const data = localStorage.getItem("cg_gallery");
-    if (data) return JSON.parse(data);
+    const data = localStorage.getItem("cg_user_images");
+    const userAdded: GalleryImage[] = data ? JSON.parse(data) : [];
+    return [...DEFAULT_GALLERY, ...userAdded];
   } catch (e) {}
   return DEFAULT_GALLERY;
 };
 
 export const saveGallery = (images: GalleryImage[]) => {
-  localStorage.setItem("cg_gallery", JSON.stringify(images));
+  const userAdded = images.filter((img) => !DEFAULT_IDS.has(img.id));
+  localStorage.setItem("cg_user_images", JSON.stringify(userAdded));
 };
 
 export const getEnquiries = (): Enquiry[] => {
