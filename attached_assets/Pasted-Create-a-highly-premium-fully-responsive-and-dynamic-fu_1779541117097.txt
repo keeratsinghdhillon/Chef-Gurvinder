@@ -1,0 +1,49 @@
+Create a highly premium, fully responsive, and dynamic full-screen single-page web application named "Chef Gurvinder's Gallery". 
+
+The tech stack should utilize HTML5, Tailwind CSS, and vanilla JavaScript (or React if preferred for state management). The design system must look elite, classy, sexy, and foodie. Use a deep, dark luxury aesthetic (e.g., charcoal/true black backgrounds) by default, with stark contrasts, elegant modern typography (Cormorant Garamond for headings, Inter for UI), and extensive whitespace to let the food photos breathe.
+
+### 1. Dynamic Intro Preloader & Entrance Animation
+- On initial page load, display an ultra-clean, minimalist cinematic preloader with smooth motion graphics.
+- Once loaded, reveal a central striking, glowing/shining interactive button. This button displays the custom "Chef Gurvinder - Logo" vector/image with his name "Chef Gurvinder" positioned elegantly aside it.
+- Directly beneath this central branding, display the classy, high-end tagline: "Passion, Experience & Artistry".
+- Clicking this glowing logo button triggers a fluid GSAP-style transition animation that fades out the landing mask and beautifully expands into the main website.
+
+### 2. Global Floating Navigation & Utility System
+A minimalist, floating glassmorphism top navigation bar containing:
+- Left: A micro-version of the Chef Gurvinder logo acting as a "scroll to top" button.
+- Right: A compact stack of minimalist utility switches:
+  * Dark Mode / Light Mode toggle.
+  * Reading Mode toggle (which instantly hides UI clutter, dots, and buttons, isolating purely the photography and a clean card grid).
+  * Ambient Background Music button (loads and toggles a smooth, looping low-fi Light Jazz audio track; starts muted by default to respect browser policies, flashing gently to encourage user interaction).
+
+### 3. Immersive Asymmetrical Mosaic Gallery Grid
+- Display a fluid, dynamic, and endless-scroll style CSS Grid/Flexbox masonry layout showcasing high-fidelity culinary art images without names, texts, or descriptions overlaid on them.
+- Images should have varying aspect ratios and grid spans to look like a high-fashion editorial magazine layout.
+- Include a dynamic filter/sorting system controlled via an elegant, minimalist dot-matrix dashboard or abstract geometric nodes (sorting by subtle tags like "Plating Style", "Textures", or "Vibrant Hues" natively mapped in the backend data array).
+- Micro-interactions: Images must feature premium hover effects (a gentle transform: scale(1.02) zoom, subtle contrast enhancement, and dynamic soft-shadow shifting).
+- Lightbox: Clicking an image must launch a gorgeous full-screen minimalist modal with a blurred backdrop, allowing deep visual inspection with smooth swipe/fade transitions.
+- The gallery grid must load dynamically from a central JavaScript state array. Implement native lazy loading for high performance on both mobile and desktop views.
+
+### 4. Secure Admin Mode & Real-time Live Content Editing
+- Implement an discrete "Admin" button hidden elegantly in the corner or footer.
+- Clicking "Admin" launches a clean modal prompting for a password. The access password is: Jaiguruji@7786
+- Once authenticated successfully, the entire interface transforms into an editable layout:
+  * An "Upload / Add Image" panel appears seamlessly at the top of the gallery grid.
+  * Admin can paste a new image URL or simulate a file upload, tagging its visual categories (Plating, Textures, Hues).
+  * To ensure data persistence so that newly added images are visible on all other external devices globally, implement a mock database layer using the browser's localStorage for local execution, but structure the code cleanly with a modular fetch API configuration so it can easily map directly to a database or serverless backend (like Vercel KV, Supabase, or Firebase) during Vercel deployment.
+  * Each image container in Admin Mode reveals a subtle "Delete" node to instantly strip a photo from the live array.
+
+### 5. Luxury Editorial "About Us" Footer Section
+Located at the lower section of the page, styled as an elite editorial layout:
+- Features the crisp "Chef Gurvinder - Photo" beautifully framed next to an engaging professional bio text outlining an elite Executive Chef and Nutritionist specializing in Precision Nutritional Logistics and plant-forward "Vegetable Steakhouse" concepts with over 20 years of high-tier culinary artistry.
+- Embedded below the bio, place highly distinct, direct-action minimalist contact links:
+  * Direct WhatsApp links for both corporate contact numbers: +91 86997 50263 and +91 9810642310.
+  * Direct clean link icons pointing to his official LinkedIn profile (https://www.linkedin.com/in/chefgurvinder/) and his professional email (chefgurvinder9@gmail.com).
+
+### 6. Interactive "Place an Enquiry" Hub
+- Positioned at the absolute bottom area of the footer, present a sleek, high-end "Place an Enquiry" interactive contact card.
+- Captures client fields: Name, Email, Contact Number, and Bespoke Message.
+- When submitted, the enquiry data appends programmatically to an encrypted or hidden state array.
+- Admin View Mode: When logged into the Admin Mode using the security password, an exclusive "View Client Enquiries" panel uncollapses inside the dashboard, displaying all submitted enquiries in a clean table layout, complete with separate deletion nodes to manage and clear processed messages.
+
+Ensure the entire application features flawless fluid layouts, maintaining hyper-responsiveness across mobile phones, tablets, ultra-wide desktop monitors, and is ready for instantaneous deployment on Vercel.
