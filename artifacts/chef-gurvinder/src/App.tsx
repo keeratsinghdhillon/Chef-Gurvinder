@@ -14,7 +14,7 @@ import { getGallery, saveGallery, getEnquiries, saveEnquiry, deleteEnquiry, Gall
 import { ambientMusic } from "@/lib/audio";
 
 import logoPath from "@assets/Chef_Gurvinder_-_Logo_1779540364040.jpg";
-import chefPhotoPath from "@assets/Chef_Gurvinder_-_Photo_1779540364041.png";
+import chefPhotoPath from "@assets/chef-gurvinder-new-photo.png";
 
 // Schema for Enquiry Form
 const enquirySchema = z.object({
@@ -240,8 +240,8 @@ export default function App() {
                       Specialising in Precision Nutritional Logistics and plant-forward <span className="italic text-foreground">"Vegetable Steakhouse"</span> concepts, he brings unparalleled craftsmanship to every plate — where science meets artistry, and vegetables become the hero of fine dining.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-6 pt-6 border-t border-border">
-                      <a href="https://wa.me/918699750263" target="_blank" rel="noreferrer" className="flex items-center gap-3 text-sm tracking-wide hover:text-primary transition-colors">
-                        <MessageCircle size={18} /> +91 86997 50263
+                      <a href="https://wa.me/918288062636" target="_blank" rel="noreferrer" className="flex items-center gap-3 text-sm tracking-wide hover:text-primary transition-colors">
+                        <MessageCircle size={18} /> +91 82880 62636
                       </a>
                       <a href="https://wa.me/919810642310" target="_blank" rel="noreferrer" className="flex items-center gap-3 text-sm tracking-wide hover:text-primary transition-colors">
                         <MessageCircle size={18} /> +91 9810642310
