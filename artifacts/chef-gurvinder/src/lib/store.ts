@@ -70,6 +70,15 @@ import uploaded17 from "@assets/image_1788269569711.png";
 import uploaded18 from "@assets/image_1788269575995.png";
 import uploaded19 from "@assets/image_1788269584784.png";
 import uploaded20 from "@assets/image_1788269589566.png";
+import uploaded21 from "@assets/image_1788269621878.png";
+import uploaded22 from "@assets/image_1788269629850.png";
+import uploaded23 from "@assets/image_1788269637325.png";
+import uploaded24 from "@assets/image_1788269640995.png";
+import uploaded25 from "@assets/image_1788269644910.png";
+import uploaded26 from "@assets/image_1788269649063.png";
+import uploaded27 from "@assets/image_1788269656526.png";
+import uploaded28 from "@assets/image_1788269673972.png";
+import uploaded29 from "@assets/image_1788269682500.png";
 
 const DEFAULT_GALLERY: GalleryImage[] = [
   { id: "f1",  src: food1,  tags: ["Plating Style"], addedAt: 1 },
@@ -128,6 +137,15 @@ const DEFAULT_GALLERY: GalleryImage[] = [
   { id: "u18", src: uploaded18, tags: ["Plating Style", "Vibrant Hues"], addedAt: 54 },
   { id: "u19", src: uploaded19, tags: ["Plating Style", "Textures"], addedAt: 55 },
   { id: "u20", src: uploaded20, tags: ["Plating Style", "Vibrant Hues"], addedAt: 56 },
+  { id: "u21", src: uploaded21, tags: ["Plating Style", "Textures"], addedAt: 57 },
+  { id: "u22", src: uploaded22, tags: ["Plating Style", "Vibrant Hues"], addedAt: 58 },
+  { id: "u23", src: uploaded23, tags: ["Plating Style", "Vibrant Hues"], addedAt: 59 },
+  { id: "u24", src: uploaded24, tags: ["Plating Style", "Textures"], addedAt: 60 },
+  { id: "u25", src: uploaded25, tags: ["Plating Style", "Vibrant Hues"], addedAt: 61 },
+  { id: "u26", src: uploaded26, tags: ["Plating Style", "Textures"], addedAt: 62 },
+  { id: "u27", src: uploaded27, tags: ["Plating Style", "Vibrant Hues"], addedAt: 63 },
+  { id: "u28", src: uploaded28, tags: ["Plating Style", "Textures"], addedAt: 64 },
+  { id: "u29", src: uploaded29, tags: ["Plating Style", "Vibrant Hues"], addedAt: 65 },
 ];
 
 const DEFAULT_IDS = new Set(DEFAULT_GALLERY.map((img) => img.id));
