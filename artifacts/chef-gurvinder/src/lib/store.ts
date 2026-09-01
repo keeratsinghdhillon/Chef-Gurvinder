@@ -50,6 +50,26 @@ import food33 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.41_(1)_1779541606
 import food34 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.41_1779541606228.jpeg";
 import food35 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.42_(1)_1779541606229.jpeg";
 import food36 from "@assets/WhatsApp_Image_2026-05-23_at_15.52.42_(2)_1779541606230.jpeg";
+import uploaded1 from "@assets/image_1788269429782.png";
+import uploaded2 from "@assets/image_1788269439539.png";
+import uploaded3 from "@assets/image_1788269445860.png";
+import uploaded4 from "@assets/image_1788269453142.png";
+import uploaded5 from "@assets/image_1788269457617.png";
+import uploaded6 from "@assets/image_1788269463614.png";
+import uploaded7 from "@assets/image_1788269474791.png";
+import uploaded8 from "@assets/image_1788269521791.png";
+import uploaded9 from "@assets/image_1788269528796.png";
+import uploaded10 from "@assets/image_1788269533289.png";
+import uploaded11 from "@assets/image_1788269540797.png";
+import uploaded12 from "@assets/image_1788269544830.png";
+import uploaded13 from "@assets/image_1788269549092.png";
+import uploaded14 from "@assets/image_1788269553251.png";
+import uploaded15 from "@assets/image_1788269560523.png";
+import uploaded16 from "@assets/image_1788269565992.png";
+import uploaded17 from "@assets/image_1788269569711.png";
+import uploaded18 from "@assets/image_1788269575995.png";
+import uploaded19 from "@assets/image_1788269584784.png";
+import uploaded20 from "@assets/image_1788269589566.png";
 
 const DEFAULT_GALLERY: GalleryImage[] = [
   { id: "f1",  src: food1,  tags: ["Plating Style"], addedAt: 1 },
@@ -88,6 +108,26 @@ const DEFAULT_GALLERY: GalleryImage[] = [
   { id: "f34", src: food34, tags: ["Textures", "Vibrant Hues"], addedAt: 34 },
   { id: "f35", src: food35, tags: ["Plating Style"], addedAt: 35 },
   { id: "f36", src: food36, tags: ["Plating Style", "Textures"], addedAt: 36 },
+  { id: "u1", src: uploaded1, tags: ["Plating Style", "Textures"], addedAt: 37 },
+  { id: "u2", src: uploaded2, tags: ["Plating Style", "Vibrant Hues"], addedAt: 38 },
+  { id: "u3", src: uploaded3, tags: ["Plating Style", "Vibrant Hues"], addedAt: 39 },
+  { id: "u4", src: uploaded4, tags: ["Plating Style", "Vibrant Hues"], addedAt: 40 },
+  { id: "u5", src: uploaded5, tags: ["Plating Style", "Textures"], addedAt: 41 },
+  { id: "u6", src: uploaded6, tags: ["Plating Style", "Vibrant Hues"], addedAt: 42 },
+  { id: "u7", src: uploaded7, tags: ["Plating Style", "Textures"], addedAt: 43 },
+  { id: "u8", src: uploaded8, tags: ["Plating Style", "Vibrant Hues"], addedAt: 44 },
+  { id: "u9", src: uploaded9, tags: ["Plating Style", "Textures"], addedAt: 45 },
+  { id: "u10", src: uploaded10, tags: ["Plating Style", "Vibrant Hues"], addedAt: 46 },
+  { id: "u11", src: uploaded11, tags: ["Plating Style", "Textures"], addedAt: 47 },
+  { id: "u12", src: uploaded12, tags: ["Plating Style", "Vibrant Hues"], addedAt: 48 },
+  { id: "u13", src: uploaded13, tags: ["Plating Style", "Textures"], addedAt: 49 },
+  { id: "u14", src: uploaded14, tags: ["Plating Style", "Vibrant Hues"], addedAt: 50 },
+  { id: "u15", src: uploaded15, tags: ["Plating Style", "Textures"], addedAt: 51 },
+  { id: "u16", src: uploaded16, tags: ["Plating Style", "Vibrant Hues"], addedAt: 52 },
+  { id: "u17", src: uploaded17, tags: ["Plating Style", "Textures"], addedAt: 53 },
+  { id: "u18", src: uploaded18, tags: ["Plating Style", "Vibrant Hues"], addedAt: 54 },
+  { id: "u19", src: uploaded19, tags: ["Plating Style", "Textures"], addedAt: 55 },
+  { id: "u20", src: uploaded20, tags: ["Plating Style", "Vibrant Hues"], addedAt: 56 },
 ];
 
 const DEFAULT_IDS = new Set(DEFAULT_GALLERY.map((img) => img.id));
