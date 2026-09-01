@@ -325,6 +325,32 @@
   }
 }
 
+/* The entrance is a fixed layer on desktop. On small screens it becomes a
+   native touch scroll region so the stacked hero can be fully explored. */
+.hero-preloader {
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 767px) {
+  .hero-entrance {
+    min-height: max(100dvh, 52rem);
+    align-items: flex-start;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+
+  .hero-content {
+    gap: 3rem;
+    padding-top: .75rem;
+  }
+
+  .hero-footer-left,
+  .hero-footer-right {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hero-entrance *,
   .hero-entrance::before,

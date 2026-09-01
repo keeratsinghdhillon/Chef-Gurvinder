@@ -106,7 +106,7 @@ export default function App() {
             initial={{ opacity: 1 }}
             exit={{ opacity: 0, scale: 1.03 }}
             transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed inset-0 z-50"
+            className="hero-preloader fixed inset-0 z-50 overflow-x-hidden overflow-y-auto"
           >
             <EntranceHero logoPath={logoPath} chefPhotoPath={chefPhotoPath} onEnter={() => setPreloaderActive(false)} />
           </motion.div>
@@ -401,7 +401,7 @@ function EntranceHero({
         transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
       />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-12 pt-10 md:grid-cols-[1.02fr_.98fr] md:gap-6 md:pt-0">
+      <div className="hero-content relative z-10 mx-auto grid w-full max-w-7xl items-center gap-12 pt-10 md:grid-cols-[1.02fr_.98fr] md:gap-6 md:pt-0">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -459,11 +459,11 @@ function EntranceHero({
         </motion.div>
       </div>
 
-      <div className="absolute bottom-7 left-6 z-10 flex items-center gap-3 md:bottom-10 md:left-12">
+      <div className="hero-footer-left absolute bottom-7 left-6 z-10 flex items-center gap-3 md:bottom-10 md:left-12">
         <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.45)]">Move to explore</span>
         <span className="h-px w-12 bg-[hsl(var(--hero-paper)/.32)]" />
       </div>
-      <p className="absolute bottom-7 right-6 z-10 font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.4)] md:bottom-10 md:right-12">Scroll / discover</p>
+      <p className="hero-footer-right absolute bottom-7 right-6 z-10 font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.4)] md:bottom-10 md:right-12">Scroll / discover</p>
     </div>
   );
 }
