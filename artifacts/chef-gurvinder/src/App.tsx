@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { Moon, Sun, Eye, Music, X, Trash, Plus, Linkedin, Mail, MessageCircle } from "lucide-react";
+import { motion, AnimatePresence, useMotionValue, useReducedMotion, useSpring, useTransform } from "framer-motion";
+import { ArrowUpRight, Moon, Sun, Eye, Music, X, Trash, Plus, Linkedin, MessageCircle } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -104,27 +104,11 @@ export default function App() {
           <motion.div
             key="preloader"
             initial={{ opacity: 1 }}
-            exit={{ opacity: 0, scale: 1.05 }}
-            transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black"
+            exit={{ opacity: 0, scale: 1.03 }}
+            transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+            className="fixed inset-0 z-50"
           >
-            <motion.button
-              onClick={() => setPreloaderActive(false)}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 1.5, duration: 0.8 }}
-              className="group flex flex-col items-center gap-6 cursor-pointer focus:outline-none"
-            >
-              <div className="relative">
-                <div className="absolute inset-0 bg-primary/20 blur-2xl rounded-full group-hover:bg-primary/40 transition-colors duration-700 animate-pulse"></div>
-                <img src={logoPath} alt="Chef Gurvinder Logo" className="relative w-32 h-32 md:w-48 md:h-48 rounded-full border border-primary/30 object-cover" />
-              </div>
-              <div className="text-center space-y-2">
-                <h1 className="text-white font-serif text-3xl md:text-5xl tracking-widest uppercase glow-text">Chef Gurvinder</h1>
-                <p className="text-white/60 font-sans tracking-[0.2em] text-xs md:text-sm uppercase">Passion, Experience & Artistry</p>
-                <p className="text-primary font-sans tracking-[0.3em] text-xs uppercase animate-pulse">Click Me</p>
-              </div>
-            </motion.button>
+            <EntranceHero logoPath={logoPath} chefPhotoPath={chefPhotoPath} onEnter={() => setPreloaderActive(false)} />
           </motion.div>
         )}
       </AnimatePresence>
@@ -352,6 +336,146 @@ export default function App() {
 // -----------------------------------------------------------------------------
 // Sub-Components
 // -----------------------------------------------------------------------------
+
+function EntranceHero({
+  logoPath,
+  chefPhotoPath,
+  onEnter,
+}: {
+  logoPath: string;
+  chefPhotoPath: string;
+  onEnter: () => void;
+}) {
+  const reduceMotion = useReducedMotion();
+  const pointerX = useMotionValue(0);
+  const pointerY = useMotionValue(0);
+  const smoothX = useSpring(pointerX, { stiffness: 80, damping: 22, mass: 0.6 });
+  const smoothY = useSpring(pointerY, { stiffness: 80, damping: 22, mass: 0.6 });
+  const portraitX = useTransform(smoothX, (value) => value * 0.8);
+  const portraitY = useTransform(smoothY, (value) => value * 0.8);
+  const logoX = useTransform(smoothX, (value) => value * -0.35);
+  const logoY = useTransform(smoothY, (value) => value * -0.35);
+  const orbitX = useTransform(smoothX, (value) => value * 0.35);
+  const orbitY = useTransform(smoothY, (value) => value * 0.35);
+
+  const handlePointerMove = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (reduceMotion) return;
+    const bounds = event.currentTarget.getBoundingClientRect();
+    pointerX.set(((event.clientX - bounds.left) / bounds.width - 0.5) * 28);
+    pointerY.set(((event.clientY - bounds.top) / bounds.height - 0.5) * 22);
+  };
+
+  const resetPointer = () => {
+    pointerX.set(0);
+    pointerY.set(0);
+  };
+
+  return (
+    <div
+      className="hero-entrance relative flex min-h-[100dvh] w-full items-center overflow-hidden px-6 py-10 md:px-12 lg:px-20"
+      onPointerMove={handlePointerMove}
+      onPointerLeave={resetPointer}
+      data-testid="hero-entrance"
+    >
+      <div className="absolute left-6 top-7 z-10 flex items-center gap-3 md:left-12 md:top-10">
+        <span className="h-px w-8 bg-[hsl(var(--hero-copper))]" />
+        <span className="hidden font-mono text-[10px] uppercase tracking-[0.28em] text-[hsl(var(--hero-paper)/.6)] sm:inline md:text-xs">A culinary portfolio</span>
+      </div>
+
+      <div className="absolute right-6 top-7 z-10 text-right md:right-12 md:top-10">
+        <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.46)]">New Delhi / India</p>
+        <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.2em] text-[hsl(var(--hero-copper))]">Est. 2004</p>
+      </div>
+
+      <motion.div
+        aria-hidden="true"
+        className="hero-orbit absolute left-[8%] top-[18%] h-[19rem] w-[29rem] md:left-[15%] md:top-[13%] md:h-[30rem] md:w-[46rem]"
+        style={reduceMotion ? undefined : { x: orbitX, y: orbitY }}
+        animate={reduceMotion ? undefined : { rotate: [-24, -20, -24] }}
+        transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
+      />
+      <motion.div
+        aria-hidden="true"
+        className="absolute bottom-[14%] right-[6%] h-24 w-24 rounded-full border border-[hsl(var(--hero-rust)/.35)] md:bottom-[18%] md:right-[15%] md:h-40 md:w-40"
+        style={reduceMotion ? undefined : { x: logoX, y: logoY }}
+        animate={reduceMotion ? undefined : { y: [0, -12, 0] }}
+        transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
+      />
+
+      <div className="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-12 pt-10 md:grid-cols-[1.02fr_.98fr] md:gap-6 md:pt-0">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.9, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
+          className="max-w-2xl"
+        >
+          <p className="mb-5 font-mono text-[10px] uppercase tracking-[0.32em] text-[hsl(var(--hero-copper))] md:text-xs">The table is set</p>
+          <h1 className="max-w-[10ch] font-serif text-[clamp(4.5rem,11vw,9.7rem)] font-light leading-[.76] tracking-[-.055em] text-[hsl(var(--hero-paper))]">
+            Cooked
+            <em className="block pl-[.7em] text-[hsl(var(--hero-copper))]">with purpose.</em>
+          </h1>
+          <p className="mt-8 max-w-md text-sm font-light leading-7 text-[hsl(var(--hero-paper)/.66)] md:mt-10 md:text-base">
+            Twenty years of fire, precision, and plant-forward imagination — served from Chef Gurvinder&apos;s kitchen to your table.
+          </p>
+          <motion.button
+            type="button"
+            onClick={onEnter}
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.65 }}
+            whileHover={reduceMotion ? undefined : { y: -3 }}
+            whileTap={reduceMotion ? undefined : { scale: 0.98 }}
+            className="hero-enter-button group mt-9 inline-flex min-h-14 items-center gap-6 rounded-full border border-[hsl(var(--hero-copper)/.7)] bg-[hsl(var(--hero-copper))] px-6 py-3 text-left text-[hsl(var(--hero-ink))] transition-colors hover:bg-[hsl(var(--hero-paper))] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--hero-copper))] focus-visible:ring-offset-4 focus-visible:ring-offset-[hsl(var(--hero-ink))] md:mt-11"
+            data-testid="button-enter-gallery"
+          >
+            <span>
+              <span className="block font-mono text-[9px] uppercase tracking-[0.22em] opacity-70">Enter the gallery</span>
+              <span className="mt-0.5 block font-serif text-xl leading-none">See the craft</span>
+            </span>
+            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[hsl(var(--hero-ink)/.22)] transition-transform duration-300 group-hover:rotate-45">
+              <ArrowUpRight size={17} strokeWidth={1.5} />
+            </span>
+          </motion.button>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95, y: 20 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 1.1, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+          className="relative mx-auto h-[21rem] w-[min(78vw,22rem)] md:h-[34rem] md:w-[min(36vw,27rem)]"
+          style={reduceMotion ? undefined : { x: portraitX, y: portraitY }}
+        >
+          <div className="absolute -inset-5 border border-[hsl(var(--hero-paper)/.12)] md:-inset-8" />
+          <div className="absolute -bottom-5 -left-5 h-28 w-28 border-b border-l border-[hsl(var(--hero-copper)/.7)] md:-bottom-8 md:-left-8 md:h-40 md:w-40" />
+          <img
+            src={chefPhotoPath}
+            alt="Chef Gurvinder in his kitchen"
+            className="hero-portrait relative h-full w-full object-cover object-top saturate-[.78]"
+            data-testid="img-chef-portrait"
+          />
+          <div className="absolute inset-x-4 bottom-4 flex items-end justify-between border-t border-[hsl(var(--hero-paper)/.28)] pt-3 md:inset-x-6 md:bottom-6">
+            <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.8)]">Gurvinder / 01</p>
+            <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-copper))]">Chef · Nutritionist</p>
+          </div>
+          <motion.div
+            className="absolute -right-8 top-[18%] hidden border border-[hsl(var(--hero-paper)/.18)] bg-[hsl(var(--hero-ink)/.65)] px-3 py-2 backdrop-blur-sm md:block"
+            animate={reduceMotion ? undefined : { y: [0, -9, 0] }}
+            transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}
+          >
+            <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-[hsl(var(--hero-paper)/.55)]">Signature</p>
+            <p className="mt-1 font-serif text-lg text-[hsl(var(--hero-copper))]">Vegetable steakhouse</p>
+          </motion.div>
+        </motion.div>
+      </div>
+
+      <div className="absolute bottom-7 left-6 z-10 flex items-center gap-3 md:bottom-10 md:left-12">
+        <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.45)]">Move to explore</span>
+        <span className="h-px w-12 bg-[hsl(var(--hero-paper)/.32)]" />
+      </div>
+      <p className="absolute bottom-7 right-6 z-10 font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.4)] md:bottom-10 md:right-12">Scroll / discover</p>
+    </div>
+  );
+}
 
 function EnquiryForm() {
   const { toast } = useToast();

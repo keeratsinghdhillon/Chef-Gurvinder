@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -77,45 +77,45 @@
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
 
-  --background: 0 0% 97%;
-  --foreground: 0 0% 8%;
-  --card: 0 0% 100%;
-  --card-foreground: 0 0% 8%;
-  --card-border: 0 0% 88%;
-  --border: 0 0% 87%;
-  --primary: 43 74% 42%;
-  --primary-foreground: 0 0% 98%;
-  --muted: 0 0% 94%;
-  --muted-foreground: 0 0% 40%;
-  --accent: 43 74% 42%;
-  --accent-foreground: 0 0% 98%;
-  --secondary: 0 0% 92%;
-  --secondary-foreground: 0 0% 10%;
-  --destructive: 0 62% 47%;
-  --destructive-foreground: 0 0% 98%;
-  --input: 0 0% 87%;
-  --ring: 43 74% 42%;
-  --popover: 0 0% 100%;
-  --popover-foreground: 0 0% 8%;
-  --popover-border: 0 0% 88%;
-  --sidebar: 0 0% 100%;
-  --sidebar-foreground: 0 0% 8%;
-  --sidebar-border: 0 0% 88%;
-  --sidebar-primary: 43 74% 42%;
-  --sidebar-primary-foreground: 0 0% 98%;
-  --sidebar-accent: 43 74% 42%;
-  --sidebar-accent-foreground: 0 0% 98%;
-  --sidebar-ring: 43 74% 42%;
+  --background: 34 28% 93%;
+  --foreground: 25 27% 13%;
+  --card: 36 31% 97%;
+  --card-foreground: 25 27% 13%;
+  --card-border: 30 19% 82%;
+  --border: 30 19% 82%;
+  --primary: 25 59% 43%;
+  --primary-foreground: 36 31% 97%;
+  --muted: 34 20% 88%;
+  --muted-foreground: 25 12% 39%;
+  --accent: 14 47% 42%;
+  --accent-foreground: 36 31% 97%;
+  --secondary: 34 23% 87%;
+  --secondary-foreground: 25 27% 13%;
+  --destructive: 0 58% 42%;
+  --destructive-foreground: 36 31% 97%;
+  --input: 30 19% 82%;
+  --ring: 25 59% 43%;
+  --popover: 36 31% 97%;
+  --popover-foreground: 25 27% 13%;
+  --popover-border: 30 19% 82%;
+  --sidebar: 36 31% 97%;
+  --sidebar-foreground: 25 27% 13%;
+  --sidebar-border: 30 19% 82%;
+  --sidebar-primary: 25 59% 43%;
+  --sidebar-primary-foreground: 36 31% 97%;
+  --sidebar-accent: 25 59% 43%;
+  --sidebar-accent-foreground: 36 31% 97%;
+  --sidebar-ring: 25 59% 43%;
 
-  --chart-1: 43 74% 52%;
-  --chart-2: 35 80% 45%;
-  --chart-3: 43 74% 40%;
-  --chart-4: 43 90% 65%;
-  --chart-5: 28 80% 50%;
+  --chart-1: 25 59% 43%;
+  --chart-2: 14 47% 42%;
+  --chart-3: 35 43% 51%;
+  --chart-4: 42 62% 58%;
+  --chart-5: 20 38% 32%;
 
-  --app-font-sans: 'Inter', sans-serif;
+  --app-font-sans: 'DM Sans', sans-serif;
   --app-font-serif: 'Cormorant Garamond', serif;
-  --app-font-mono: Menlo, monospace;
+  --app-font-mono: 'Space Mono', monospace;
   --radius: .5rem;
   
   --shadow-2xs: 0px 2px 0px 0px rgba(0,0,0,0.05);
@@ -154,41 +154,41 @@
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
 
-  --background: 0 0% 4%;
-  --foreground: 0 0% 95%;
-  --card: 0 0% 7%;
-  --card-foreground: 0 0% 95%;
-  --card-border: 0 0% 14%;
-  --border: 0 0% 12%;
-  --primary: 43 74% 52%;
-  --primary-foreground: 0 0% 4%;
-  --muted: 0 0% 10%;
-  --muted-foreground: 0 0% 55%;
-  --accent: 43 74% 52%;
-  --accent-foreground: 0 0% 4%;
-  --secondary: 0 0% 9%;
-  --secondary-foreground: 0 0% 85%;
-  --destructive: 0 62% 47%;
-  --destructive-foreground: 0 0% 98%;
-  --input: 0 0% 16%;
-  --ring: 43 74% 52%;
-  --popover: 0 0% 7%;
-  --popover-foreground: 0 0% 95%;
-  --popover-border: 0 0% 14%;
-  --sidebar: 0 0% 7%;
-  --sidebar-foreground: 0 0% 95%;
-  --sidebar-border: 0 0% 14%;
-  --sidebar-primary: 43 74% 52%;
-  --sidebar-primary-foreground: 0 0% 4%;
-  --sidebar-accent: 43 74% 52%;
-  --sidebar-accent-foreground: 0 0% 4%;
-  --sidebar-ring: 43 74% 52%;
+  --background: 25 22% 7%;
+  --foreground: 37 39% 94%;
+  --card: 24 17% 10%;
+  --card-foreground: 37 39% 94%;
+  --card-border: 25 14% 19%;
+  --border: 25 14% 19%;
+  --primary: 29 64% 59%;
+  --primary-foreground: 25 22% 7%;
+  --muted: 25 16% 13%;
+  --muted-foreground: 29 12% 64%;
+  --accent: 12 48% 55%;
+  --accent-foreground: 25 22% 7%;
+  --secondary: 25 16% 16%;
+  --secondary-foreground: 37 39% 94%;
+  --destructive: 0 55% 51%;
+  --destructive-foreground: 37 39% 94%;
+  --input: 25 14% 23%;
+  --ring: 29 64% 59%;
+  --popover: 24 17% 10%;
+  --popover-foreground: 37 39% 94%;
+  --popover-border: 25 14% 19%;
+  --sidebar: 24 17% 10%;
+  --sidebar-foreground: 37 39% 94%;
+  --sidebar-border: 25 14% 19%;
+  --sidebar-primary: 29 64% 59%;
+  --sidebar-primary-foreground: 25 22% 7%;
+  --sidebar-accent: 29 64% 59%;
+  --sidebar-accent-foreground: 25 22% 7%;
+  --sidebar-ring: 29 64% 59%;
 
-  --chart-1: 43 74% 52%;
-  --chart-2: 35 80% 45%;
-  --chart-3: 43 74% 40%;
-  --chart-4: 43 90% 65%;
-  --chart-5: 28 80% 50%;
+  --chart-1: 29 64% 59%;
+  --chart-2: 12 48% 55%;
+  --chart-3: 37 44% 52%;
+  --chart-4: 42 68% 64%;
+  --chart-5: 18 35% 42%;
 }
 
 @layer base {
@@ -260,5 +260,77 @@
   .border.active-elevate-2:not(.no-active-interaction-elevate)::after,
   .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
     inset: -1px;
+  }
+}
+
+/* Editorial entrance stage: intentionally richer than the utilitarian gallery
+   beneath it, while remaining CSS-only and inexpensive to load. */
+.hero-entrance {
+  --hero-ink: 29 30% 8%;
+  --hero-paper: 37 40% 94%;
+  --hero-copper: 29 64% 59%;
+  --hero-rust: 12 48% 55%;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 70% 18%, hsl(var(--hero-rust) / .18), transparent 26rem),
+    radial-gradient(circle at 25% 80%, hsl(var(--hero-copper) / .14), transparent 22rem),
+    hsl(var(--hero-ink));
+  color: hsl(var(--hero-paper));
+}
+
+.hero-entrance::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .28;
+  background-image: linear-gradient(hsl(var(--hero-paper) / .07) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--hero-paper) / .07) 1px, transparent 1px);
+  background-size: 5rem 5rem;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+.hero-entrance::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  opacity: .06;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+
+.hero-orbit {
+  border: 1px solid hsl(var(--hero-paper) / .18);
+  border-radius: 999px;
+  transform: rotate(-24deg);
+}
+
+.hero-portrait {
+  box-shadow: 1.5rem 2rem 4rem hsl(29 30% 2% / .48), 0 0 0 1px hsl(var(--hero-paper) / .2);
+}
+
+.hero-enter-button {
+  box-shadow: 0 1rem 2rem hsl(29 30% 2% / .22), inset 0 1px 0 hsl(var(--hero-paper) / .35);
+  background-color: hsl(var(--hero-copper));
+  color: hsl(var(--hero-ink));
+  opacity: 1;
+}
+
+@media (max-width: 639px) {
+  .hero-enter-button {
+    width: min(100%, 18rem);
+    justify-content: space-between;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-entrance *,
+  .hero-entrance::before,
+  .hero-entrance::after {
+    animation-duration: .001ms !important;
+    transition-duration: .001ms !important;
+    scroll-behavior: auto !important;
   }
 }

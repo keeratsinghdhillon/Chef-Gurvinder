@@ -119,6 +119,7 @@ import uploaded66 from "@assets/image_1788270878899.png";
 import uploaded67 from "@assets/image_1788270885457.png";
 import uploaded68 from "@assets/image_1788270894601.png";
 import uploaded69 from "@assets/image_1788271195803.png";
+import uploaded70 from "@assets/image_1788271289395.png";
 
 const DEFAULT_GALLERY: GalleryImage[] = [
   { id: "f1",  src: food1,  tags: ["Plating Style"], addedAt: 1 },
@@ -226,6 +227,7 @@ const DEFAULT_GALLERY: GalleryImage[] = [
   { id: "u67", src: uploaded67, tags: ["Plating Style", "Vibrant Hues"], addedAt: 103 },
   { id: "u68", src: uploaded68, tags: ["Plating Style", "Textures"], addedAt: 104 },
   { id: "u69", src: uploaded69, tags: ["Plating Style", "Vibrant Hues"], addedAt: 105 },
+  { id: "u70", src: uploaded70, tags: ["Plating Style", "Textures"], addedAt: 106 },
 ];
 
 const DEFAULT_IDS = new Set(DEFAULT_GALLERY.map((img) => img.id));
