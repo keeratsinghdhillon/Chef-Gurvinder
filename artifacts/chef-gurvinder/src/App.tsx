@@ -383,8 +383,7 @@ function EntranceHero({
       </div>
 
       <div className="absolute right-6 top-7 z-10 text-right md:right-12 md:top-10">
-        <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.46)]">New Delhi / India</p>
-        <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.2em] text-[hsl(var(--hero-copper))]">Est. 2004</p>
+        <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.46)]">Mumbai</p>
       </div>
 
       <motion.div
@@ -454,17 +453,9 @@ function EntranceHero({
             data-testid="img-chef-portrait"
           />
           <div className="absolute inset-x-4 bottom-4 flex items-end justify-between border-t border-[hsl(var(--hero-paper)/.28)] pt-3 md:inset-x-6 md:bottom-6">
-            <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.8)]">Gurvinder / 01</p>
-            <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-copper))]">Chef · Nutritionist</p>
+            <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-paper)/.8)]">Chef Gurvinder</p>
+            <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-[hsl(var(--hero-copper))]">Executive Chef and Nutritionist Chef</p>
           </div>
-          <motion.div
-            className="absolute -right-8 top-[18%] hidden border border-[hsl(var(--hero-paper)/.18)] bg-[hsl(var(--hero-ink)/.65)] px-3 py-2 backdrop-blur-sm md:block"
-            animate={reduceMotion ? undefined : { y: [0, -9, 0] }}
-            transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-[hsl(var(--hero-paper)/.55)]">Signature</p>
-            <p className="mt-1 font-serif text-lg text-[hsl(var(--hero-copper))]">Vegetable steakhouse</p>
-          </motion.div>
         </motion.div>
       </div>
 
