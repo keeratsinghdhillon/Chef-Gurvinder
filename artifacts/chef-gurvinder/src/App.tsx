@@ -122,6 +122,7 @@ export default function App() {
               <div className="text-center space-y-2">
                 <h1 className="text-white font-serif text-3xl md:text-5xl tracking-widest uppercase glow-text">Chef Gurvinder</h1>
                 <p className="text-white/60 font-sans tracking-[0.2em] text-xs md:text-sm uppercase">Passion, Experience & Artistry</p>
+                <p className="text-primary font-sans tracking-[0.3em] text-xs uppercase animate-pulse">Click Me</p>
               </div>
             </motion.button>
           </motion.div>
